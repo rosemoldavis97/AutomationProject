@@ -1,0 +1,12 @@
+com\obsqura\rmart_supermarket\Testscript\SubCategoryPageTest.class
+com\obsqura\rmart_supermarket\Testscript\ManageNewsPageTest.class
+com\obsqura\rmart_supermarket\Testscript\LoginPageTest.class
+com\obsqura\rmart_supermarket\Testscript\CategoryPageTest.class
+com\obsqura\rmart_supermarket\Testscript\AdminUsersPageTest.class
+com\obsqura\rmart_supermarket\Testscript\HomePageTest.class
+com\obsqura\rmart_supermarket\Testscript\ManageContactPageTest.class
+com\obsrura\rmart\generateReport\Listeners.class
+com\obsqura\rmart_supermarket\Testscript\Base.class
+com\obsqura\rmart_supermarket\Testscript\ManageProductPageTest.class
+com\obsqura\rmart\retry\Retry.class
+com\obsqura\rmart_supermarket\Testscript\ManageFooterTextPageTest.class

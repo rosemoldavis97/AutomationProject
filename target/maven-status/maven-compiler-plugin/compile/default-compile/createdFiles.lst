@@ -1,0 +1,17 @@
+com\obsqura\rmart\utilities\WaitUtility.class
+com\obsqura\rmart_supermarketPages\ManageNewsPage.class
+com\obsqura\rmart\utilities\ExcelUtility.class
+com\obsqura\rmart\utilities\PageUtility.class
+com\obsqura\rmart_supermarketPages\LoginPage.class
+com\obsqura\rmart_supermarketPages\SubCategoryPage.class
+com\obsqura\rmart_supermarketPages\ManageProductPage.class
+com\obsqura\rmart_supermarketPages\AdminUsersPage.class
+com\obsqura\rmart_supermarketPages\ManageContactPage.class
+com\obsqura\rmart\constant\Constant.class
+com\obsqura\rmart\utilities\ScreenshotUtility.class
+com\obsqura\rmart\utilities\ExtendReportUtility.class
+com\obsqura\rmart\utilities\FakerUtility.class
+com\obsqura\rmart\utilities\FileUploadUtility.class
+com\obsqura\rmart_supermarketPages\CategoryPage.class
+com\obsqura\rmart_supermarketPages\HomePage.class
+com\obsqura\rmart_supermarketPages\ManageFooterTextPage.class
